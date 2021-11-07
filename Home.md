@@ -41,4 +41,7 @@ A task can have multiple sub-tasks.
 * But if there are multiple tasks that need to be created ( when there are multiple direct contributors ) to achieve a feature, a feature can be created to group a set of tasks
 * Feature does not have a separate timeline. Timeline for the feature will be derived based on the timeline for related tasks
  
+## Project
+* Task status will be defined for a project
+* And relevant users need to be tagged for a project
 
