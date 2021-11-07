@@ -16,6 +16,7 @@
 * A task can be assigned to only one at any given moment. 
 * Assigned can be changed while the task is moving from state to state
 * But for a given task only one assigned will be considered for reporting purposes
+* Task can have a set of collaborators. 
 
 ## Sub Task
 A task can have multiple sub-tasks.
@@ -34,3 +35,10 @@ A task can have multiple sub-tasks.
    * Started date time
    * End date time
    * Assign to
+
+## Feature/Issue
+* This is not required
+* But if there are multiple tasks that need to be created ( when are multiple direct contributers ) to achieve a feature, a feature can be created to group a set of tasks
+ * test
+ * test
+
