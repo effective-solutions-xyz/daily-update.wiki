@@ -27,5 +27,5 @@ A task can have multiple sub-tasks.
 * States are defined for each project separately
 * But it must have a `COMPLETE` state. With is the last state of the task journey. Once the task is completed it needs to be moved to the `COMPLET` status
 * User can sort state priority accordingly. and add or remove tasks later as required
-* But there may be some specific status based on the **project type**
-
+* But there may be required specific status based on the **project type**
+* Following parameters 
