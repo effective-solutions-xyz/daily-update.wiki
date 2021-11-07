@@ -7,7 +7,7 @@
 * Project Type
 * Workplace
 * Daily Update
-* Grant Chart
+* Grantt Chart
 * Planning
 * Release
 
@@ -61,8 +61,8 @@ A task can have multiple sub-tasks.
   * And point form
 * In addition to this customized content, the system will add automated content based on the task status changes
 
-## Grant Chart
-* Grant chart will be generated based on time planning for tasks and tasks task status updates
+## Grantt Chart
+* Grantt chart will be generated based on time planning for tasks and tasks task status updates
 
 ## Planing
 * Planning will be done at the task level.
