@@ -38,7 +38,7 @@ A task can have multiple sub-tasks.
 
 ## Feature/Issue
 * This is not required
-* But if there are multiple tasks that need to be created ( when are multiple direct contributers ) to achieve a feature, a feature can be created to group a set of tasks
- * test
- * test
+* But if there are multiple tasks that need to be created ( when are multiple direct contributors ) to achieve a feature, a feature can be created to group a set of tasks
+  * test
+  * test
 
