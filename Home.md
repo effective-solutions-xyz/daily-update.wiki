@@ -29,4 +29,8 @@ A task can have multiple sub-tasks.
 * User can sort state priority accordingly. and add or remove tasks later as required
 * But there may be required specific status based on the **project type**
 * Following parameters are configured for a task related to a given state
-> * adjlsakd
+   * Planned start date
+   * Planned end date
+   * Started date time
+   * End date time
+   * Assign to
