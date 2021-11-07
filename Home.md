@@ -45,3 +45,8 @@ A task can have multiple sub-tasks.
 * Task status will be defined for a project
 * And relevant users need to be tagged for a project
 
+## Project Type
+* Project type is used to feature customization
+* There can be a predefined set of statuses based on the project time
+* Some of them may be required
+
