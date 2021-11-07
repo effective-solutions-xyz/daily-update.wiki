@@ -50,3 +50,24 @@ A task can have multiple sub-tasks.
 * There can be a predefined set of statuses based on the project time
 * Some of them may be required
 
+## Workspace
+* Account can have multiple workspaces
+* This may be important to manage multiple legal entities 
+
+## Daily Update
+* This is used to create the daily update email
+* User can create a daily update for a particular day and add any customized content as 
+  * Paragraph
+  * And point form
+* In addition to this customized content, the system will add automated content based on the task status changes
+
+## Grant Chart
+* Grant chart will be generated based on time planning for tasks and tasks task status updates
+
+## Planing
+* Planning will be done at the task level.
+* Any overall planning or draft planning diagram will be generated based on the task level planning 
+
+## Release
+* Release will group a set of features/issues or tasks which are planned for a particular release
+* Any automated customer notifications will be generated based on the content in the release note.
