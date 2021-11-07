@@ -38,7 +38,7 @@ A task can have multiple sub-tasks.
 
 ## Feature/Issue
 * This is not required
-* But if there are multiple tasks that need to be created ( when are multiple direct contributors ) to achieve a feature, a feature can be created to group a set of tasks
-  * test
-  * test
+* But if there are multiple tasks that need to be created ( when there are multiple direct contributors ) to achieve a feature, a feature can be created to group a set of tasks
+* Feature does not have a separate timeline. Timeline for the feature will be derived based on the timeline for related tasks
+ 
 
