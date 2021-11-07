@@ -4,6 +4,7 @@
 * State
 * Feature/Issue
 * Project
+* Project Type
 * Workplace
 * Daily Update
 * Grant Chart
@@ -21,5 +22,10 @@ A task can have multiple sub-tasks.
 * Subtasks can be used to break down the main task.
 * But it does not contain a start date and, end date or any status
 * Can't assign sub-tasks to another user. 
-* 
+
+## State
+* States are defined for each project separately
+* But it must have a `COMPLETE` state. With is the last state of the task journey. Once the task is completed it needs to be moved to the `COMPLET` status
+* User can sort state priority accordingly. and add or remove tasks later as required
+* But there may be some specific status based on the **project type**
 
