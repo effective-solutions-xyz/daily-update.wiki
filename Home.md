@@ -7,7 +7,7 @@
 * Project Type
 * Workplace
 * Daily Update
-* Grantt Chart
+* Gantt Chart
 * Planning
 * Release
 
