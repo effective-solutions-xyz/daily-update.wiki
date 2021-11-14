@@ -20,10 +20,15 @@ Required feature development mainly for the following tasks
 * That means the user can add whatever the manual content wanted. But in addition to that system will add auto-generated content based on the task status update and timeline 
 
 ## Gantt Chart
-* Since the system has task level information about the time planing and status update, it can generate gantt chart to visualize
+* Since the system has task level information about the time planning and status update, it can generate a Gantt chart to visualize
   * time planning and current status of the development and a comparison 
   * current resource allocation
   * resource level task allocation
 
 ## Release Management
-
+* After creating a new release, release-ready tasks can be tagged to a non completed release
+* States of the release will be decided based on the status of the related tasks
+* Release completion email
+  * concept of this is something related to the daily update email
+  * users can add a manual content and the system will add a auto-generated content based on the task information related to the release
+ 
